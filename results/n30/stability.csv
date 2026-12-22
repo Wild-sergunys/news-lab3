@@ -1,0 +1,5 @@
+model,mode,stability
+frida,short,0.996969696969697
+frida,detailed,0.996969696969697
+qwen,short,0.42727272727272725
+qwen,detailed,0.5666666666666667
