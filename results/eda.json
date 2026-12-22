@@ -1,0 +1,14 @@
+{
+    "total": 71913,
+    "train": 57530,
+    "test": 14383,
+    "classes": 11,
+    "empty_texts": 0,
+    "duplicates": 496,
+    "test_train_overlap": 123,
+    "mean_length": 1267.8769485350354,
+    "median_length": 1155.0,
+    "median_words": 158.0,
+    "p95_length": 2252.0,
+    "texts_with_digits": 62529
+}

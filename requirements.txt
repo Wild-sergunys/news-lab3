@@ -1,0 +1,10 @@
+torch==2.11.0
+transformers==4.57.6
+huggingface_hub==0.36.0
+pandas
+numpy
+pyarrow
+scikit-learn
+matplotlib
+tqdm
+frida-decisions @ https://github.com/ai-forever/FRIDA-Decisions/archive/refs/tags/v0.4.0.zip
